@@ -1,0 +1,379 @@
+[
+  {
+    "id": "profession.hu:3060298",
+    "url": "https://www.profession.hu/allas/webfejlesztesi-reszlegvezeto-unix-auto-kft-budapest-3060298",
+    "title": "Webfejlesztési részlegvezető",
+    "companyName": "UNIX AUTÓ KFT.",
+    "confidentialCompany": false,
+    "companyUrl": "https://www.profession.hu/allasok/unix-auto-kft/1,0,0,0,0,0,0,0,0,0,13061",
+    "locationLabel": "Budapest XIII.kerület",
+    "city": "Budapest",
+    "region": "Budapest",
+    "postalCode": "1131",
+    "country": "HU",
+    "remote": "unknown",
+    "employmentType": "full_time",
+    "salaryMin": 1800000,
+    "salaryMax": 2000000,
+    "salaryCurrency": "HUF",
+    "salaryPeriod": "month",
+    "datePosted": "2026-11-27T16:55:17+01:00",
+    "validThrough": "2026-12-28T01:43:37+01:00",
+    "experienceLevel": "3-5 év tapasztalat",
+    "industry": "IT programozás, Fejlesztés",
+    "skills": [],
+    "source": "profession.hu",
+    "sourceId": "3060298",
+    "scrapedAt": "2026-12-01T00:43:35.432Z",
+    "salaryType": "net",
+    "salaryText": "Nettó 1,8M - 2,0M Ft havi bér",
+    "salaryRounded": false,
+    "workingTime": "Teljes munkaidő",
+    "contractTypes": [
+      "Alkalmazotti jogviszony"
+    ],
+    "workSchedule": [],
+    "suitableFor": [],
+    "experienceYearsMin": 3,
+    "experienceYearsMax": 5,
+    "languages": [],
+    "drivingLicences": [],
+    "occupation": "IT tanácsadó, Elemző, Auditor",
+    "district": "XIII",
+    "locations": [
+      "Budapest XIII.kerület"
+    ],
+    "benefits": [
+      "Céges autó",
+      "Sport támogatás"
+    ],
+    "mainTasks": [
+      "Webfejlesztési projektek szakmai vezetése",
+      "A Rád bízott csapat irányítása",
+      "Idő- és erőforrástervek készítése, nyomon követése és betartatása",
+      "Együttműködés az üzleti területekkel"
+    ],
+    "companyId": "13061",
+    "companyRating": null,
+    "applyUrl": "https://www.profession.hu/jelentkezes/3060298",
+    "applicationType": "karrierlink",
+    "isPromoted": false,
+    "searchUrl": null,
+    "description": "Céginformáció\nA 35 éves Unix Autó Magyarország piacvezető és Közép-Európa egyik meghatározó autóalkatrész- kereskedelmi vállalata. 3 országban közel 3000 munkatárssal és mintegy 180 áruházban szolgáljuk ki partnereinket és vásárlóinkat. Büszkék vagyunk rá, hogy eredményes működésünk elismeréseként 2…",
+    "requirements": [
+      "Felsőfokú műszaki végzettség",
+      "Releváns vezetői tapasztalat - min. 3 év",
+      "Webes technológiák, megoldások magabiztos ismerete",
+      "MS SQL magabiztos ismerete",
+      ".NET Core, Angular, Razor technológiák ismerete"
+    ],
+    "education": "Főiskola",
+    "workHours": null
+  },
+  {
+    "id": "profession.hu:3060289",
+    "url": "https://www.profession.hu/allas/szoftverfejlesztesi-reszlegvezeto-erp-unix-auto-kft-budapest-3060289",
+    "title": "Szoftverfejlesztési Részlegvezető - ERP",
+    "companyName": "UNIX AUTÓ KFT.",
+    "confidentialCompany": false,
+    "companyUrl": "https://www.profession.hu/allasok/unix-auto-kft/1,0,0,0,0,0,0,0,0,0,13061",
+    "locationLabel": "Budapest XIII.kerület",
+    "city": "Budapest",
+    "region": "Budapest",
+    "postalCode": "1131",
+    "country": "HU",
+    "remote": "unknown",
+    "employmentType": "full_time",
+    "salaryMin": 1800000,
+    "salaryMax": 2000000,
+    "salaryCurrency": "HUF",
+    "salaryPeriod": "month",
+    "datePosted": "2026-11-27T16:54:15+01:00",
+    "validThrough": "2026-12-28T01:43:39+01:00",
+    "experienceLevel": "1-3 év tapasztalat",
+    "industry": "IT programozás, Fejlesztés",
+    "skills": [],
+    "source": "profession.hu",
+    "sourceId": "3060289",
+    "scrapedAt": "2026-12-01T00:43:35.432Z",
+    "salaryType": "gross",
+    "salaryText": "Br. 1,8M - 2,0M Ft havi bér",
+    "salaryRounded": false,
+    "workingTime": "Teljes munkaidő",
+    "contractTypes": [
+      "Alkalmazotti jogviszony"
+    ],
+    "workSchedule": [],
+    "suitableFor": [],
+    "experienceYearsMin": 1,
+    "experienceYearsMax": 3,
+    "languages": [],
+    "drivingLicences": [],
+    "occupation": "Programozó, Fejlesztő",
+    "district": "XIII",
+    "locations": [
+      "Budapest XIII.kerület"
+    ],
+    "benefits": [
+      "Céges autó"
+    ],
+    "mainTasks": [
+      "A fejlesztői részleg – 3-4 fő – szakmai és operatív vezetése.",
+      "A saját fejlesztésű ERP rendszer továbbfejlesztése és karbantartásának koordinálása - a fejlesztési feladatok, prioritások, határidők és kapacitások tervezése. A fejlesztési minőség és az üzletmenet-folytonosság biztosítása."
+    ],
+    "companyId": "13061",
+    "companyRating": null,
+    "applyUrl": "https://www.profession.hu/jelentkezes/3060289",
+    "applicationType": "karrierlink",
+    "isPromoted": false,
+    "searchUrl": null,
+    "description": "Céginformáció\nA 35 éves Unix Autó Magyarország piacvezető és Közép-Európa egyik meghatározó autóalkatrész-kereskedelmi vállalata. 3 országban közel 3000 munkatárssal és mintegy 180 áruházban szolgáljuk ki partnereinket és vásárlóinkat. Büszkék vagyunk rá, hogy eredményes működésünk elismeréseként 20…",
+    "requirements": [
+      "Felsőfokú informatikai végzettséggel rendelkezel.",
+      "Többéves szoftverfejlesztési és vezetői tapasztalatod van.",
+      ".NET és C#-ismeretekkel rendelkezel, és képes vagy a kapcsolódó technológiai és architekturális döntések szakmai irányítására.",
+      "Vettél már részt meglévő rendszerek korszerűsítésében vagy technológiai átállásban.",
+      "Ismered az AI-alapú technológiák vállalati alkalmazási lehetőségeit, és képes vagy azok üzleti értékét, műszaki megvalósíthatóságát és kockázatait értékelni.",
+      "Képes vagy műszaki és üzleti szempontok alapján megalapozott döntéseket hozni és azokat az érintettek felé képviselni.",
+      "Hatékonyan szervezed és motiválod a csapatod."
+    ],
+    "education": "Középiskola",
+    "workHours": "napi 8 óra"
+  },
+  {
+    "id": "profession.hu:3060281",
+    "url": "https://www.profession.hu/allas/test-automation-engineer-playwright-jmeter-mindfly-kft-budapest-3060281",
+    "title": "Test Automation Engineer – Playwright & JMeter",
+    "companyName": "MindFly Kft.",
+    "confidentialCompany": false,
+    "companyUrl": "https://www.profession.hu/allasok/mindfly-kft/1,0,0,0,0,0,0,0,0,0,93465",
+    "locationLabel": "Budapest XIII.kerület",
+    "city": "Budapest",
+    "region": "Budapest",
+    "postalCode": null,
+    "country": "HU",
+    "remote": "hybrid",
+    "employmentType": "full_time",
+    "salaryMin": 1200000,
+    "salaryMax": 1500000,
+    "salaryCurrency": "HUF",
+    "salaryPeriod": "month",
+    "datePosted": "2026-11-27T09:41:24+01:00",
+    "validThrough": "2026-12-28T01:43:39+01:00",
+    "experienceLevel": "5-10 év tapasztalat",
+    "industry": "IT programozás, Fejlesztés",
+    "skills": [
+      "Angol felsőfok",
+      "Német alapfok"
+    ],
+    "source": "profession.hu",
+    "sourceId": "3060281",
+    "scrapedAt": "2026-12-01T00:43:35.432Z",
+    "salaryType": "gross",
+    "salaryText": "Br. 1,2M - 1,5M Ft havi bér",
+    "salaryRounded": false,
+    "workingTime": "Teljes munkaidő",
+    "contractTypes": [
+      "Alkalmazotti jogviszony"
+    ],
+    "workSchedule": [
+      "Kötött munkarend"
+    ],
+    "suitableFor": [],
+    "experienceYearsMin": 5,
+    "experienceYearsMax": 10,
+    "languages": [
+      "Angol felsőfok",
+      "Német alapfok"
+    ],
+    "drivingLicences": [],
+    "occupation": "Tesztelő, Tesztmérnök",
+    "district": "XIII",
+    "locations": [
+      "Budapest XIII.kerület"
+    ],
+    "benefits": [
+      "Céges üdülés, üdültetés",
+      "Szakmai tréningek"
+    ],
+    "mainTasks": [
+      "Actively shaping and further developing test automation together with the team",
+      "Becoming familiar with business processes and translating them into meaningful test scenarios",
+      "Developing and maintaining tests at different levels – from the user interface and APIs to end-to-end processes"
+    ],
+    "companyId": "93465",
+    "companyRating": null,
+    "applyUrl": "https://www.profession.hu/jelentkezes/3060281",
+    "applicationType": "website",
+    "isPromoted": false,
+    "searchUrl": null,
+    "description": "Responsibilities\nYour task is to support our client's delivery team in ensuring the quality of financing applications through\nautomated tests. The focus is on developing and executing automated tests and continuously improving\nexisting test solutions. You will become familiar with the business proce…",
+    "requirements": [
+      "Several years of experience in software testing with a focus on test automation",
+      "Practical experience with API and GUI tests, ideally with Playwright and JMeter",
+      "Knowledge of REST APIs, interfaces and end-to-end processes",
+      "Development know-how: confident handling of code and experience in some of the following areas:",
+      "JavaScript/TypeScript, Java, Angular, backend services/microservices, Git and CI/CD",
+      "Ability to read and understand code and to analyze technical errors",
+      "Ability to navigate a complex system landscape confidently",
+      "Interest in understanding the business context in detail in addition to test automation",
+      "independent, solution-oriented way of working and willingness to take responsibility",
+      "Good communication skills in English"
+    ],
+    "education": "Főiskola",
+    "workHours": null
+  },
+  {
+    "id": "profession.hu:3059273",
+    "url": "https://www.profession.hu/allas/global-ict-and-sharepoint-specialist-magyarorszagi-terre-des-hommes-alapitvany-lausanne-budapest-3059273",
+    "title": "Global ICT and SharePoint Specialist",
+    "companyName": "Magyarországi Terre Des Hommes Alapitvány Lausanne",
+    "confidentialCompany": false,
+    "companyUrl": "https://www.profession.hu/allasok/magyarorszagi-terre-des-hommes-alapitvany-lausanne/1,0,0,0,0,0,0,0,0,0,38848",
+    "locationLabel": "Budapest IX.kerület",
+    "city": "Budapest",
+    "region": "Budapest",
+    "postalCode": null,
+    "country": "HU",
+    "remote": "hybrid",
+    "employmentType": "full_time",
+    "salaryMin": 1160000,
+    "salaryMax": 1160000,
+    "salaryCurrency": "HUF",
+    "salaryPeriod": "month",
+    "datePosted": "2026-11-26T18:35:02+01:00",
+    "validThrough": "2026-12-27T01:43:40+01:00",
+    "experienceLevel": "5-10 év tapasztalat",
+    "industry": "IT üzemeltetés, Telekommunikáció",
+    "skills": [
+      "Angol felsőfok"
+    ],
+    "source": "profession.hu",
+    "sourceId": "3059273",
+    "scrapedAt": "2026-12-01T00:43:35.432Z",
+    "salaryType": "gross",
+    "salaryText": "Br. 1,2M Ft havi bér",
+    "salaryRounded": false,
+    "workingTime": "Teljes munkaidő",
+    "contractTypes": [
+      "Alkalmazotti jogviszony"
+    ],
+    "workSchedule": [
+      "Kötött munkarend"
+    ],
+    "suitableFor": [],
+    "experienceYearsMin": 5,
+    "experienceYearsMax": 10,
+    "languages": [
+      "Angol felsőfok"
+    ],
+    "drivingLicences": [],
+    "occupation": "IT support, Helpdesk",
+    "district": "IX",
+    "locations": [
+      "Budapest IX.kerület"
+    ],
+    "benefits": [
+      "Cafeteria",
+      "Egészségbiztosítás"
+    ],
+    "mainTasks": [
+      "providing user support on Level 1 and Level 2",
+      "managing IT infrastructure",
+      "performing basic network administration",
+      "providing operational support to delegations",
+      "administering the SharePoint environment",
+      "Administer the SharePoint Online environment: sites, libraries, permissions, sharing settings and storage."
+    ],
+    "companyId": "38848",
+    "companyRating": null,
+    "applyUrl": "https://www.profession.hu/jelentkezes/3059273",
+    "applicationType": "karrierlink",
+    "isPromoted": false,
+    "searchUrl": null,
+    "description": "Responsibilities\nCONTEXT\nThe Global ICT and SharePoint Specialist serves as technical point of contact across all countries of operation of Tdh and plays a key role in:\n- providing user support on Level 1 and Level 2\n\n- managing IT infrastructure\n\n- performing basic network administration\n\n- providi…",
+    "requirements": [],
+    "education": "Egyetem",
+    "workHours": null
+  },
+  {
+    "id": "profession.hu:3057103",
+    "url": "https://www.profession.hu/allas/bi-csoportvezeto-eszfk-nonprofit-kft-budapest-3057103",
+    "title": "BI csoportvezető",
+    "companyName": "ESZFK Nonprofit Kft.",
+    "confidentialCompany": false,
+    "companyUrl": "https://www.profession.hu/allasok/eszfk-nonprofit-kft/1,0,0,0,0,0,0,0,0,0,103905",
+    "locationLabel": "Budapest XI.kerület",
+    "city": "Budapest",
+    "region": "Budapest",
+    "postalCode": null,
+    "country": "HU",
+    "remote": "hybrid",
+    "employmentType": "full_time",
+    "salaryMin": 1100000,
+    "salaryMax": 1300000,
+    "salaryCurrency": "HUF",
+    "salaryPeriod": "month",
+    "datePosted": "2026-11-23T16:09:31+01:00",
+    "validThrough": "2026-12-24T01:43:41+01:00",
+    "experienceLevel": "3-5 év tapasztalat",
+    "industry": "IT programozás, Fejlesztés",
+    "skills": [],
+    "source": "profession.hu",
+    "sourceId": "3057103",
+    "scrapedAt": "2026-12-01T00:43:35.432Z",
+    "salaryType": "gross",
+    "salaryText": "Br. 1,1M - 1,3M Ft havi bér",
+    "salaryRounded": false,
+    "workingTime": "Teljes munkaidő",
+    "contractTypes": [
+      "Alkalmazotti jogviszony"
+    ],
+    "workSchedule": [
+      "Kötött munkarend"
+    ],
+    "suitableFor": [],
+    "experienceYearsMin": 3,
+    "experienceYearsMax": 5,
+    "languages": [],
+    "drivingLicences": [],
+    "occupation": "IT tanácsadó, Elemző, Auditor",
+    "district": "XI",
+    "locations": [
+      "Budapest XI.kerület"
+    ],
+    "benefits": [
+      "Cafeteria",
+      "Élet- és balesetbiztosítás"
+    ],
+    "mainTasks": [
+      "A BI elemzői csapat szakmai irányítása, munkájának szervezése és támogatása",
+      "A csapattagok szakmai feladatainak összehangolása, kapacitásainak figyelemmel kísérése",
+      "Az Elektronikus Egészségügyi Szolgáltatási Tér (EESZT) működéséhez kapcsolódó üzleti intelligencia és adatelemzési feladatok ellátása"
+    ],
+    "companyId": "103905",
+    "companyRating": null,
+    "applyUrl": "https://www.profession.hu/jelentkezes/3057103",
+    "applicationType": "website",
+    "isPromoted": true,
+    "searchUrl": null,
+    "description": "Céginformáció\nAz Egészséginformatikai Szolgáltató és Fejlesztési Központnál előremutató, korszerű informatikai megoldásokat Magyarországnak. Az EESZT továbbfejlesztése mellett az orvosok, ápolók munkáját támogató és a betegek gyógyulását elősegítő további digitális megoldások megvalósításával is fog…",
+    "requirements": [
+      "Legalább 3–5 éves szakmai tapasztalattal rendelkezel, üzleti intelligencia, adatelemzési, riporting- vagy adattárházi területen",
+      "Legalább középfokú végzettséggel rendelkezel",
+      "Magabiztos SQL-ismerettel rendelkezel, és önállóan készítesz összetett lekérdezéseket",
+      "Ismered a relációs adatbázisok és az adattárházi rendszerek működésének alapelveit",
+      "Van tapasztalatod üzleti vagy szakmai igények elemzésében, követelmények megfogalmazásában és dokumentálásában",
+      "Dolgoztál már BI- vagy adatvizualizációs eszközökkel",
+      "Jó elemzőkészséggel, rendszerszemlélettel és problémamegoldó képességgel rendelkezel",
+      "Képes vagy egy szakmai csapat munkájának megszervezésére, a feladatok összehangolására és a kollégák támogatására",
+      "Határozottan és érthetően kommunikálsz, képes vagy különböző szakterületekkel hatékonyan együttműködni",
+      "Nyitott vagy mások szakmai támogatására, mentorálására és egy csapat munkájának összefogására",
+      "Könnyen tanulsz új technológiákat, és nyitott vagy az új megoldásokra",
+      "Rendelkezel szakmai angol nyelvtudással",
+      "Feladatgazdai szemlélettel rendelkezel, proaktív vagy, önállóan és csapatban is hatékonyan dolgozol"
+    ],
+    "education": "Középiskola",
+    "workHours": null
+  }
+]
